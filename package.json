@@ -1,0 +1,15 @@
+{
+  "name": "discord-ticket-bot-v2",
+  "version": "2.0.0",
+  "description": "Advanced Discord ticket system with SQLite, priorities, notes, auto-close, and ratings",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
